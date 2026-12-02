@@ -9,3 +9,13 @@ print("Угадай действие! Вводи +, -, *, /. Для выхода
 while True:
     a = random.randint(1, 100)
     b = random.randint(1, 100)
+    op = random.choice(['+', '-', '*', '/'])
+    if op == '+':
+        res = a + b
+    if op == '-':
+        res = a - b
+    if op == '*':
+        res = a * b
+    if op == '/':
+        res = a / b
+
